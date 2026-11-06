@@ -1,12 +1,12 @@
 # DIFFormer: Diffusion-based (Graph) Transformers
 
-The official implementation for ICLR23 paper "DIFFormer: Scalable (Graph) Transformers Induced by Energy Constrained Diffusion".
+The official implementation for ICLR2023 spotlight paper "DIFFormer: Scalable (Graph) Transformers Induced by Energy Constrained Diffusion".
 
 Related material: [[Conference Paper](https://arxiv.org/pdf/2301.09474.pdf) | [Extended Paper](https://arxiv.org/pdf/2409.09111)], [Blog [Chinese](https://zhuanlan.zhihu.com/p/622970740) | [English](https://medium.com/towards-data-science/how-to-build-graph-transformers-with-o-n-complexity-d507e103d30a)], [[Video](https://www.bilibili.com/video/BV1dP411C7Ti/?share_source=copy_web&vd_source=28f0a1823e05d5df3685cb9737bba371)] 
 
 DIFFormer is a general-purpose encoder that can be used to compute instance representations with their latent/observed interactions accommodated.
 
-This work is built upon [NodeFormer](https://github.com/qitianwu/NodeFormer) (NeurIPS22) which is a scalable Transformer for large graphs with linear complexity. 
+This work is built upon [NodeFormer](https://github.com/qitianwu/NodeFormer) (NeurIPS2022 spotlight) which is a scalable Transformer for large graphs with linear complexity. 
 
 ## What's news
 
